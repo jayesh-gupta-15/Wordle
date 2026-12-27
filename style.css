@@ -1,0 +1,124 @@
+body{
+    background-color: rgb(228, 244, 249);
+}
+#block{
+    border: 2px solid black;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    justify-self: center;
+    width: fit-content;
+
+    padding: 10px;
+
+    margin-top: 2em;
+}   
+
+#boxes {
+    display : grid;
+
+    /* height: 2em;
+    width: 2em; */
+
+    grid-template-columns: repeat(5 , 1fr);
+    grid-template-rows: repeat(5 , 1fr);
+
+    row-gap: 15px;
+    column-gap: 5px;
+    
+    /* height: 2em;
+    width: 2em; */
+    
+    padding: 10px;
+    color : white;
+
+    font-family: Verdana;
+}
+
+.grid{
+    display: flex;
+    justify-content: center; /* Centers the letter horizontally */
+    align-items: center; 
+    font-size: 1.5em;
+
+    border-radius: 12px;
+    padding : 10px 10px ;
+
+}
+
+#boxes div{
+    border: 2px solid black;
+    height: 1em;
+    width: 1em;
+    margin : 1px 0.05;
+    color : black;
+}
+
+#submit{
+    margin: 1em;
+
+    height: fit-content;
+    width: fit-content;
+
+    padding: 0.5em 2em;
+    font-family :Verdana;
+    font-size: 1em;
+    font-weight:500;
+
+    background-color: rgb(75, 255, 75);
+    color : rgb(106, 106, 106);
+
+    border: none;
+    border: 1.5px solid black;
+
+    border-radius: 3px;
+
+}
+
+#submit:hover{
+    background-color: rgb(69, 216, 69);
+}
+
+#submit:active,
+#submit.press {
+    background-color: rgb(217, 240, 209);
+    color: black;
+}
+
+#keyboard{
+    margin: 1em;
+}
+#firstRow div, #secondRow div, #thirdRow div{
+    border: 2px solid black;
+    height: 10px;
+    width: 10px;
+    margin: 1px 0.05px ;  
+
+}
+
+#firstRow , #secondRow , #thirdRow {
+    display: flex;
+    justify-content: center;
+    
+
+    margin : 8px 60px;
+    /* border : 2px solid black; */
+
+    column-gap: 5px;
+
+}
+
+
+.board{
+    display: flex;
+    justify-content: center; /* Centers the letter horizontally */
+    align-items: center; 
+
+    border-radius: 6px;
+    padding : 10px 10px ;
+
+    font-family: Verdana;
+
+}
